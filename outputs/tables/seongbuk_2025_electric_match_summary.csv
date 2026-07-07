@@ -1,0 +1,2 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output,schema
+11290,성북구,77031,6552,6247,9,7,0.7777777777777778,7,outputs/tables/seongbuk_public_2025_electric_match_check.csv,english

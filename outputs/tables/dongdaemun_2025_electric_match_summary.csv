@@ -1,0 +1,2 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output
+11230,동대문구,85602,6098,5825,13,13,1.0,13,outputs/tables/dongdaemun_public_2025_electric_match_check.csv

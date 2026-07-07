@@ -1,0 +1,4 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output
+11545,금천구,34179,2886,2791,4,4,1.0,4,outputs/tables/geumcheon_public_2025_electric_match_check.csv
+11350,노원구,77217,3812,3658,18,14,0.7777777777777778,14,outputs/tables/nowon_public_2025_electric_match_check.csv
+11320,도봉구,38408,3233,3147,4,4,1.0,4,outputs/tables/dobong_public_2025_electric_match_check.csv

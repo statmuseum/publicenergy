@@ -12,7 +12,13 @@ data/raw/*.csv
 data/raw/*.xlsx
 data/raw/*.xls
 data/raw/*.zip
+data/raw/reference_inputs/*.csv
+data/raw/reference_inputs/*.xlsx
+data/raw/reference_inputs/*.xls
+data/raw/reference_inputs/*.zip
+!data/raw/reference_inputs/README.md
 
 outputs/.DS_Store
+outputs/reports/*_render/
 data/.DS_Store
-
+tmp/

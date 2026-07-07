@@ -1,0 +1,2 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output
+11410,서대문구,63260,4718,4513,13,12,0.9230769230769231,12,outputs/tables/seodaemun_public_2025_electric_match_check.csv

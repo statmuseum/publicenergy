@@ -6,7 +6,7 @@ from utils import PROCESSED_DIR, ensure_project_dirs, read_csv_required, require
 
 ensure_project_dirs()
 
-def dea_input_vrs(group, input_col="annual_electric_kWh", output_cols=None):
+def dea_input_vrs(group, input_col="총에너지_TOE", output_cols=None):
     if output_cols is None:
         output_cols = ["연면적"]
     group = group.copy()
@@ -62,9 +62,9 @@ def dea_input_vrs(group, input_col="annual_electric_kWh", output_cols=None):
     return group
 
 analysis = read_csv_required(PROCESSED_DIR / "analysis_dataset.csv")
-require_columns(analysis, ["cluster", "annual_electric_kWh", "연면적"], "analysis_dataset.csv")
+require_columns(analysis, ["cluster", "총에너지_TOE", "연면적"], "analysis_dataset.csv")
 
-for col in ["cluster", "annual_electric_kWh", "연면적", "상주인구", "운영시간", "이용인원"]:
+for col in ["cluster", "총에너지_TOE", "annual_electric_kWh", "연면적", "상주인구", "운영시간", "이용인원"]:
     if col in analysis.columns and col != "cluster":
         analysis[col] = pd.to_numeric(analysis[col], errors="coerce")
 
@@ -76,7 +76,7 @@ for optional_col in ["상주인구", "운영시간", "이용인원"]:
 results = []
 for c in sorted(analysis["cluster"].dropna().unique()):
     g = analysis[analysis["cluster"] == c].copy()
-    g = dea_input_vrs(g, input_col="annual_electric_kWh", output_cols=output_cols)
+    g = dea_input_vrs(g, input_col="총에너지_TOE", output_cols=output_cols)
     results.append(g)
 
 analysis_dea = pd.concat(results).reset_index(drop=True)

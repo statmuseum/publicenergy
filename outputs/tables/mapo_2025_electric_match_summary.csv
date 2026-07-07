@@ -1,0 +1,2 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output
+11440,마포구,95732,8161,7796,12,12,1.0,12,outputs/tables/mapo_public_2025_electric_match_check.csv

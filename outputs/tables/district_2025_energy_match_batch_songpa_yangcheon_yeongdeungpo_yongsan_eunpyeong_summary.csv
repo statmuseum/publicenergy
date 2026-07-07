@@ -1,0 +1,6 @@
+﻿code,district,energy,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output,unmatched_count,high_outlier_count,low_outlier_count
+11710,송파구,electric,71369,6073,5828,17,16,0.9411764705882353,16,outputs/tables/songpa_public_2025_electric_match_check.csv,1,0,4
+11470,양천구,electric,45482,3839,3738,11,10,0.9090909090909091,10,outputs/tables/yangcheon_public_2025_electric_match_check.csv,1,0,1
+11560,영등포구,gas,57096,4932,4496,18,16,0.8888888888888888,15,outputs/tables/yeongdeungpo_public_2025_gas_match_check.csv,2,0,1
+11170,용산구,electric,68592,5934,5488,13,13,1.0,13,outputs/tables/yongsan_public_2025_electric_match_check.csv,0,1,1
+11380,은평구,electric,65822,5579,5352,9,9,1.0,8,outputs/tables/eunpyeong_public_2025_electric_match_check.csv,0,1,5

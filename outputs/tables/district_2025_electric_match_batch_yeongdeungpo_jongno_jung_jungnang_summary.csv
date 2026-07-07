@@ -1,0 +1,5 @@
+﻿code,district,energy,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output,unmatched_count,high_outlier_count,low_outlier_count,schema
+11560,영등포구,electric,88216,7485,7212,18,17,0.9444444444444444,16,outputs/tables/yeongdeungpo_public_2025_electric_match_check.csv,1,0,2,english
+11110,종로구,electric,105419,8992,8542,22,20,0.9090909090909091,19,outputs/tables/jongno_public_2025_electric_match_check.csv,2,0,4,english
+11140,중구,electric,87883,7513,7109,24,22,0.9166666666666666,20,outputs/tables/jung_public_2025_electric_match_check.csv,2,0,4,english
+11260,중랑구,electric,60072,5083,4921,8,7,0.875,7,outputs/tables/jungnang_public_2025_electric_match_check.csv,1,0,0,english

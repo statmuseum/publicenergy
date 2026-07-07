@@ -1,0 +1,2 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output
+11590,동작구,58243,4274,4097,7,7,1.0,7,outputs/tables/dongjak_public_2025_electric_match_check.csv

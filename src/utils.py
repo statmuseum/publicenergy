@@ -33,6 +33,14 @@ def first_existing_file(*paths):
     raise FileNotFoundError(f"Required file not found. Tried: {candidates}")
 
 
+def optional_first_existing_file(*paths):
+    for path in paths:
+        path = Path(path)
+        if path.exists():
+            return path
+    return None
+
+
 def read_csv_required(path, **kwargs):
     return pd.read_csv(require_file(path), **kwargs)
 
@@ -77,6 +85,13 @@ def clean_text(series):
         series.astype(str)
         .str.strip()
         .str.replace(r"\s+", " ", regex=True)
+    )
+
+def normalize_address(series):
+    return (
+        clean_text(series)
+        .str.replace(" ", "", regex=False)
+        .str.replace(r"\.0\b", "", regex=True)
     )
 
 def extract_year_from_date(series):

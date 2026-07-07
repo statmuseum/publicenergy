@@ -1,0 +1,2 @@
+﻿code,district,source_rows_2025,unique_parcels_2025,full12_parcels_2025,public_parcels,matched,match_rate,full12_matched,output
+11650,서초구,82625,6870,6585,19,17,0.8947368421052632,17,outputs/tables/seocho_public_2025_electric_match_check.csv
